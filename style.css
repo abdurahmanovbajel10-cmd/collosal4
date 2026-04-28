@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body {
+  background: rgba(11, 11, 34, 1);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  .headerNav {
+    display: flex;
+    gap: 30px;
+  }
+
+  button {
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+  }
+}
+
+/* hero */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 150px 0;
+  text-align: center;
+
+  h3 {
+    color: rgba(22, 252, 210, 1);
+    font-family: Noto Sans;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 10%;
+  }
+
+  h1 {
+    font-weight: 600;
+    line-height: 32px;
+    letter-spacing: 10%;
+  }
+
+  P {
+    color: rgba(255, 255, 255, 0.6);
+
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+  }
+
+  .btns {
+    display: flex;
+    gap: 20px;
+
+    button {
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 3px;
+    }
+
+    .leftBtn {
+      background: rgba(96, 22, 252, 1);
+    }
+
+    .rigthBtn {
+      background: rgba(255, 255, 255, 0.1);
+    }
+  }
+}
+/* hero */
+
+/* card */
+.card {
+  margin-bottom: 150px;
+  display: flex;
+  justify-content: space-around;
+
+  .cardOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding-left: 40px;
+
+    width: 288px;
+    height: 276px;
+    background: rgba(255, 255, 255, 0.05);
+
+    h1 {
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 50%;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 32px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+  }
+}
+.footer {
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  gap: 40px;
+}
+/* card */
